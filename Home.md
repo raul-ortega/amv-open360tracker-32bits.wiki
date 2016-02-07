@@ -38,7 +38,7 @@
 - Página de esatdo de la batería
 
 ## GPS LOCAL
-- Instalación
+- [Instalación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-instalaci%C3%B3n)
 - Configuración
 - Proveedores soportados
 - [Establecimiento de la posición HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
