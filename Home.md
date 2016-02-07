@@ -5,7 +5,7 @@
 - [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Instalaci%C3%B3n:-esquema-de-conexiones)
 - [Preparación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Instalaci%C3%B3n:-preparaci%C3%B3n)
 - [Parámetros de configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Instalaci%C3%B3n:-par%C3%A1metros-de-configuraci%C3%B3n)
-- [Carga del firmware](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Carga-del-firmware)
+- [Carga del firmware](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Instalaci%C3%B3n:-carga-del-firmware)
 - [Secuencia de inicio](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Secuencia-de-inicio)
 
 ## Configuración
