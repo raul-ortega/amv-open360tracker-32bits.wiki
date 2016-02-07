@@ -43,7 +43,8 @@
 - [Establecimiento de la posición HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
 ## Telemetría de salida: conversión de protocolos
-- Protocolos soportados
+- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-configuraci%C3%B3n)
+- [Protocolos soportados](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-protocolos-soportados)
 - Controlar otrs mecánicas: FMD
 - Conectar con app Android: Mavlink
 
