@@ -1,6 +1,6 @@
 **Arranque**
 
-Los leds verde y rojo deberían parpadear siguiendo esta secuencia de arranque:
+Cuando se inicia la controladora los leds verde y rojo deberían parpadear siguiendo esta secuencia de arranque:
 
 ```
 1.- Varios parpadeos del rojo y el verde, pero alternándose entre ellos mismos
