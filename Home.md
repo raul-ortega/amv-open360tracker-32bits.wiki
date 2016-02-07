@@ -27,7 +27,7 @@
 - [Configuración por defecto](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-configuraci%C3%B3n-por-defecto)
 - [Activar/desactivar características](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-comando-feature)
 - [Ayuda](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-ayuda)
-- Lista completa de parámetros
+- [Lista completa de parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
 
 ## DISPLAY OLED
 - Instalación
