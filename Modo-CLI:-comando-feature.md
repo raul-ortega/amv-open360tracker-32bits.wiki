@@ -17,10 +17,3 @@ suponiendo que esté desactivada.
 Para desactivarla:
 
 * feature -esaing
-
-**Efecto Easing en Servo Tilt**
-
-* set easing=**1** para usar la función **out- quart**
-* set easing=**2** para usar la función **out-circ**
-
-Para desactivarlo basta con emplear el comando **featurea -easing**.
