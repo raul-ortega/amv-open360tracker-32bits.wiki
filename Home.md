@@ -2,7 +2,7 @@
 
 ### Instalación
 - Manual de montaje del Kit
-- Conexiones de la controladora
+- [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Esquema-de-conexiones)
 - [Preparación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Preparaci%C3%B3n)
 - Parámetros de configuración
 - Carga del firmware
