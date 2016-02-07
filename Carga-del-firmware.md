@@ -1,6 +1,6 @@
 Sigue con exactitud estos pasos para instalar el firmware en la controladora.
 
-Para descargar el firmware utiliza el botón [Download ZIP]((https://github.com/raul-ortega/amv-open360tracker) que encontrarás en la página principal del proyecto. El firmware compilado y listo para subir a la controladora es el archivo con extensión .hex.
+Para descargar el firmware utiliza el botón [Download ZIP](https://github.com/raul-ortega/amv-open360tracker-32bits/archive/master.zip) que encontrarás en la página principal del proyecto. El firmware compilado y listo para subir a la controladora es el archivo con extensión .hex.
 
 ```
 1.- Coloca el jumper en los pines boot.
