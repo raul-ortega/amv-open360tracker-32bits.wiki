@@ -22,7 +22,7 @@
 
 ## El modo CLI
 - [Entrar al modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-entrar-en-modo-CLI)
-- Modificar parámetros
+- [Modificar parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-modificar-par%C3%A1metros)
 - Salvar los cambios
 - Configuración por defecto
 - Activar/desactivar características
