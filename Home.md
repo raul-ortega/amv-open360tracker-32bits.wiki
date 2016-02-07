@@ -50,8 +50,7 @@
 
 ## Puertos serie virtuales
 - Pines de conexión
-- Activar softserial
-- Asignación de funciones
+- [Configuración y asignación de ](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-series-virtuales:-configuraci%C3%B3n)
 
 ## Botones
 - Calibración
