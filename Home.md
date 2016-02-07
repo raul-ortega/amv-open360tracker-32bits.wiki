@@ -13,7 +13,7 @@
 - [Ajustar el valor de pan0](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-pan0)
 - [Calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Calibraci%C3%B3n-del-magnet%C3%B3metro)
 - [Ajustar OFFSET](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-OFFSET)
-- [Ajustar PID]()
+- [Ajustar PID](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-PID)
 
 ## Telemetría de entrada
 - Configuración del puerto serie 0 (UART1)
