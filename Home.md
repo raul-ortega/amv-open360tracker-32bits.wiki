@@ -3,6 +3,7 @@
 ### Instalación
 - Manual de montaje del Kit
 - Conexiones de la controladora
+
 ### Configuración
 - Parámetros de configuración
 - Carga del firmware
