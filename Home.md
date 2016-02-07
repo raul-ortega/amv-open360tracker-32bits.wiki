@@ -18,7 +18,7 @@
 ## Telemetría de entrada
 - [Protocolos soportados](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Protocolos-de-telemetr%C3%ADa-de-entrada)
 - [Configuración del puerto serie 0 (UART1)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n-del-puerto-serie-0-%28UART1%29)
-- Selección del protocolo
+- [Selección del protocolo](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-entrada:-selecci%C3%B3n-del-protocolo)
 
 ## El modo CLI
 - Entrar al modo CLI
