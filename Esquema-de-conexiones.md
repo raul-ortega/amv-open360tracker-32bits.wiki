@@ -1,0 +1,1 @@
+![Flip32](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/Flip32-montaje.png)
