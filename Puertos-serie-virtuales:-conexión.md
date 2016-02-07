@@ -1,0 +1,1 @@
+Consulte el [esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Instalaci%C3%B3n:-esquema-de-conexiones) para conectar dispositivos a los puertos virtuales (softserial).
