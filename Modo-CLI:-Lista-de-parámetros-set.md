@@ -1,5 +1,7 @@
 Esta es la lista completa de los parámetros que pueden ser configurados mediante el comando set:
 
+**CONTROL PID**
+
 * **p,i,d:** El valor de los valores PID (más información de como ajustarlo en la sección "Ajustar PIDs").
 
 * **max_pid_error:** Es el valor máximo permitido de la componente de Error en el cálculo de PIDs. Por debajo de ese valor el pulso pwm resultante se envía al servo.
@@ -7,6 +9,8 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 * **max_pid_accumulator:** Valor máximo del error acumulado en el cálculo de PIDs. En algunos casos en los que no se consigue ajustar los PIDs, al subir este valor es posible realizar un ajuste más fino.
 
 * **max_pid_gain:** El valor máximo de ganancia de PIDs aplicado al pulso pwm del servo pan. Este valor por defecto está a 500, y es considerado como óptimo.
+
+**SERVOS**
 
 * **tilt0:** Valor del pulso en milisegundos para que el servo tilt se posicione en el ángulo 0.
 
@@ -26,9 +30,15 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **min_pan_speed:** Si el servo de pan tiene problemas para iniciar la rotación cuando la velociad es baja, ajusta este valor hasta que el tracker se mueva de forma directa desde cada posición.
 
+* **init_servos:** Permite activar/desactivar el inicio de los servos durante el arranque. Si está activado, durante el inicio enviará al servo PAN el pulso de parada (pan0), y en el caso del servo TILT, enviará el pulso para que se mueva ala posición horizontal 0º (tilt0). Por defecto el valor de este parámetro es 0. Si usas una antena muy pesada no se recomienda la activación de este parámetro, salvo que hayas activado y configurado previamente el efecto easing para el servo tilt, y hayas ajustado el valor de pan0.
+
+**MAGNETÓMETRO**
+
 * **offset:** Si montas la placa controladora de modo que no apunte hacia el frente, ajusta este valor tantos grados como sea necesario (de 1 a 360º).
 
 * **mag_declination:** Consulta el valor que se corresponde con tu zona de vuelo en [http://www.magnetic-declination.com/](http://www.magnetic-declination.com/). Ejemplo, si la declinación magnética es 2º7 el valor a introducier es 207. Para 6º24 es 624.
+
+**TELEMETRÍA DE ENTRADA**
 
 * **telemetry_protocol:** Establece el protocolo de telemetría de entrada, desde el cual se suministra al tracker la posición del aeromodelo. Los posibles valores soportados son:
 
@@ -42,9 +52,11 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **telemetry_baud:** Es el valor de los baudios a los que se va a recibir los datos de telemetría, o los baudios a los que nos comunicamos con el tracker en modo CLI. Por defecto tiene el valor 2 (9600 bauds) y acepta valores entre 1 (4800 bauds) y 6 (250000 bauds).
 
+**SEGUIMIENTO**
+
 * **start_tracking_distance:** Es la distancia mínima a partir de la cual el tracker empieza a realizar el seguimiento del aeromodelo.
 
-* **init_servos:** Permite activar/desactivar el inicio de los servos durante el arranque. Si está activado, durante el inicio enviará al servo PAN el pulso de parada (pan0), y en el caso del servo TILT, enviará el pulso para que se mueva ala posición horizontal 0º (tilt0). Por defecto el valor de este parámetro es 0. Si usas una antena muy pesada no se recomienda la activación de este parámetro, salvo que hayas activado y configurado previamente el efecto easing para el servo tilt, y hayas ajustado el valor de pan0.
+**GPS LOCAL**
 
 * **gps_baud:** Es el valor de los baudios a los que se va a recibir los datos del GPS local. Los valores soportados son los mismos que para telemetry_baud.
 
