@@ -55,7 +55,9 @@
 - [Configuración y asignación de funciones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-series-virtuales:-configuraci%C3%B3n)
 - [Conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-serie-virtuales:-conexi%C3%B3n)
 
-## MONITORIZACIÓN DE BATERÍA ##
+## Monitorización de la batería
+- Voltaje
+- Consumo
 - Configuración
 
 ## Botones
