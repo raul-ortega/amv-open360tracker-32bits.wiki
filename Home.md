@@ -29,6 +29,9 @@
 - [Ayuda](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-ayuda)
 - [Lista completa de parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
 
+## EFECTO EASING EN SERVO TILT 
+- Configuración
+
 ## DISPLAY OLED
 - Instalación
 - Configuración
@@ -51,6 +54,9 @@
 ## Puertos serie virtuales
 - [Configuración y asignación de funciones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-series-virtuales:-configuraci%C3%B3n)
 - [Conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-serie-virtuales:-conexi%C3%B3n)
+
+## MONITORIZACIÓN DE BATERÍA ##
+- Configuración
 
 ## Botones
 - Calibración
