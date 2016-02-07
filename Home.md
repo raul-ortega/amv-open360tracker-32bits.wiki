@@ -9,7 +9,7 @@
 - [Secuencia de inicio](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Secuencia-de-inicio)
 
 ## Configuración
-- [Iniciar el modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Entrar-en-modo-CLI)
+- [Iniciar el modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-intrar-en-modo-CLI)
 - [Ajustar el valor de pan0](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-pan0)
 - [Calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Calibraci%C3%B3n-del-magnet%C3%B3metro)
 - [Ajustar OFFSET](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-OFFSET)
