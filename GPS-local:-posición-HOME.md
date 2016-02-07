@@ -10,7 +10,7 @@ Imaginemos que tenemos GPS LOCAL, y que el gps no coge los satélites preconfigu
 
 En una situación como la descrita es posible establecer la posición home mediante una pulsación simple del botón HOME. Con esa pulsación del botón, acpeto los 5 o 6 satélites que  está recibiendo el GPS local, fijándose la posición.
 
-**Resetear posición HOME **
+**Resetear posición HOME**
 
 Para resetear la posición HOME mantenga pulsado durante 3 segundos o más el botón HOME.
 
