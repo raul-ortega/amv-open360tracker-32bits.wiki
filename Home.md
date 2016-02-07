@@ -16,7 +16,7 @@
 - [Ajustar PID](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-PID)
 
 ## Telemetría de entrada
-- Protocolos soportados
+- [Protocolos soportados](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Protocolos-de-telemetr%C3%ADa-de-entrada)
 - Configuración del puerto serie 0 (UART1)
 - Selección del protocolo
 
