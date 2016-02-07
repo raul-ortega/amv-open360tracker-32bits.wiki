@@ -5,8 +5,8 @@
 - [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Esquema-de-conexiones)
 - [Preparación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Preparaci%C3%B3n)
 - [Parámetros de configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Par%C3%A1metros-de-configuraci%C3%B3n)
-- Carga del firmware
-- Secuencia de inicio
+- [Carga del firmware](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Carga-del-firmware)
+- [Secuencia de inicio](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Secuencia-de-inicio)
 
 ## Configuración
 - Iniciar el modo CLI
