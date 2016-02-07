@@ -1,7 +1,7 @@
 # amv-open360tracker 32 bits version
 
 ### Instalación
-- Manual de montaje del Kit
+- [Manual de montaje del Kit](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/docs/Manual-de-Montaje-del-Kit-aleman.pdf)
 - [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Esquema-de-conexiones)
 - [Preparación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Preparaci%C3%B3n)
 - [Parámetros de configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Par%C3%A1metros-de-configuraci%C3%B3n)
