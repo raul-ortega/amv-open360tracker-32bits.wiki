@@ -15,5 +15,6 @@ Para descargar el firmware utiliza el botón [Download ZIP](https://github.com/r
 
 Enlaces externos de descarga:
 
-[Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525).
+[Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525)
+
 [Manual NAZE32](http://www.abusemark.com/downloads/naze32_rev3.pdf)
