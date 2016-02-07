@@ -10,7 +10,7 @@
 
 ## Configuración
 - [Iniciar el modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Entrar-en-modo-CLI)
-- Ajustar el valor de pan0
+- [Ajustar el valor de pan0](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-pan0)
 - Calibración
 - Ajustar OFFSET
 - Ajustar PID
