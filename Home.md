@@ -4,40 +4,61 @@
 - Manual de montaje del Kit
 - Conexiones de la controladora
 
-### Configuración
+### Preparación
 - Parámetros de configuración
 - Carga del firmware
+- Secuencia de inicio
 
-### Protocolos de Telemetría
+## Configuración
+- Iniciar el modo CLI
+- Ajustar el valor de pan0
+- Calibración
+- Ajustar OFFSET
+- Ajustar PID
 
-Los protocolos soportados son:
+## Telemetría de entrada
+- Configuración del puerto serie 0 (UART1)
+- Selección del protocolo
 
-- GPS Telemetry (telemería GPS directa)
-- MAVLINK
-- RVOSD
-- [FrSKY D](https://github.com/raul-ortega/amv-open360tracker/wiki/Protoco-FRSKY_D)
-- FrSKY X
-- MFD
-- HOTT
-- LTM (Light Telemetry)
+## El modo CLI
+- Entrar al modo CLI
+- Modificar parámetros
+- Salvar los cambios
+- Configuración por defecto
+- Activar/desactivar características
+- Ayuda
+- Lista completa de parámetros
 
-[Más información](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Protocolos.pdf) a tener en cuenta sobre el funcionamiento del tracker con éstos protocolos.
+## DISPLAY OLED
+- Instalación
+- Configuración
+- Página de inicio
+- Página de datos telemetría
+- Página de estado del GPS
+- Página de esatdo de la batería
 
-También puede [testear los protocolos](https://github.com/raul-ortega/amv-open360tracker/tree/master/telemetry-logs) sin tener el hardware de telemetría correspondiente.sin disponer del hardware de telemetría correspondiente.
-### Puesta en marcha
+## GPS LOCAL
+- Instalación
+- Configuración
+- Proveedores soportados
+- HOME automático
+- HOME manual
+- HOME reset
 
-- [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n).
-- [Set Home](https://github.com/raul-ortega/amv-open360tracker/wiki/Set-Home).
-- Información LCD.
+## Telemetría de salida: conversión de protocolos
+- Protocolos soportados
+- Controlar otrs mecánicas: FMD
+- Conectar con app Android: Mavlink
 
-### Comunicaciones serie
+## Puertos serie virtuales
+- Pines de conexión
+- Activar softserial
+- Asignación de funciones
 
-- [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
-- [Telemetría Orange OpenLRSng](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Telemetria-Orange-OpenLRSng.pdf)
+## Botones
+- Calibración
+- Home
 
-### Configuraciones:
-
-- [NAZE32 + Cleanflight + FrsKY D](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/NAZE32%2BCleanflight%2BGPS%2BFrSkyD.pdf)
 
 
 
