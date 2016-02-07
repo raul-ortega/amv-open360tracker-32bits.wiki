@@ -41,9 +41,7 @@
 - Instalación
 - Configuración
 - Proveedores soportados
-- HOME automático
-- HOME manual
-- HOME reset
+- [Establecimiento de la posición HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
 ## Telemetría de salida: conversión de protocolos
 - Protocolos soportados
