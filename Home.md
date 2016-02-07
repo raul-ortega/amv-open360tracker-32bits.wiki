@@ -49,8 +49,8 @@
 - Conectar con app Android: Mavlink
 
 ## Puertos serie virtuales
-- Pines de conexión
 - [Configuración y asignación de ](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-series-virtuales:-configuraci%C3%B3n)
+- Pines de conexión
 
 ## Botones
 - Calibración
