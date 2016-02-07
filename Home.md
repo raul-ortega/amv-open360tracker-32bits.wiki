@@ -21,7 +21,7 @@
 - [Selección del protocolo](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-entrada:-selecci%C3%B3n-del-protocolo)
 
 ## El modo CLI
-- Entrar al modo CLI
+- [Entrar al modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-entrar-en-modo-CLI)
 - Modificar parámetros
 - Salvar los cambios
 - Configuración por defecto
