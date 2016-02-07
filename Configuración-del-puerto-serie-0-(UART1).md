@@ -3,11 +3,11 @@ Configuración del puerto serie 0 (UART1)
 Tras el primer arranque, nuestra controladora sólo puede trabajar con el puerto serie 0 (UART1) a 115200 baudios, dedicado inialmente a la telemetría de entrada.
 
 Para cambiar los baudios del puerto serie 0 (UART1) puede emplear cualquiera de los siguietnes comandos:
+```
+set telemetry_baud=valor
 
-	* set telemetry_baud=**valor**
-
-	* serial 0 1 **baudios** **baudios** 0 **bauidos**
-
+serial 0 1 baudios baudios 0 bauidos
+```
 Si utilizas el primero, en la sección de parámetros encontrarás los valores y sus correpsondientes baudios.
 
 Si optas por la segunda opcion ,debes sustituir **bauidos** por el valor deseado. El comando serial debe ir acompañado de los 6 parámetros, no se puede omitir ninguno. Por ejemplo, si queremos usar la uart1 a 9600 bauidos:
