@@ -4,9 +4,7 @@ Si tu tracker oscila para alcancar el objetivo, se pasa del objetivo ligeramente
 
 Aquí una explicación práctica de como ajustar los PIDs, por el compañero Simba:
 
-```
 La técnica consiste en aumentar la P hasta que cuando llegue al final tienda a oscilar.
 Una vez conseguido, se baja el valor hasta que cesen las oscilaciones con margen de seguridad.
 Luego aumentas la I hasta que veas que rebota sobre el final pero se amortigua.
 Luego aumentas la D para conseguir que reaccione con viveza pero siempre sin que oscile sobre el final.
-```
