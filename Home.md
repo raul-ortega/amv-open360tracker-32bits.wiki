@@ -4,7 +4,7 @@
 - Manual de montaje del Kit
 - [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Esquema-de-conexiones)
 - [Preparación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Preparaci%C3%B3n)
-- Parámetros de configuración
+- [Parámetros de configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Par%C3%A1metros-de-configuraci%C3%B3n)
 - Carga del firmware
 - Secuencia de inicio
 
