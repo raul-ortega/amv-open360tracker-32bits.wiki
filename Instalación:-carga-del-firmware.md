@@ -5,7 +5,7 @@ Para descargar el firmware utiliza el botón [Download ZIP](https://github.com/r
 ```
 1.- Coloca el jumper en los pines boot.
 2.- Conecta el cable Micro USB a la controladora y al PC.
-3.- Abre el programa Flash Loader Demonstrator.
+3.- Abre el programa [Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525).
 4.- Sigue las instrucciones del modo boot del manual de la NAZE32.
 5.- Cierra el programa Flash Loader Demonstrator.
 6.- Desconecta el cable Micro USB.
