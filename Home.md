@@ -11,9 +11,9 @@
 ## Configuración
 - [Iniciar el modo CLI](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Entrar-en-modo-CLI)
 - [Ajustar el valor de pan0](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Ajustar-pan0)
-- Calibración
-- Ajustar OFFSET
-- Ajustar PID
+- [Calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Calibraci%C3%B3n-del-magnet%C3%B3metro)
+- [Ajustar OFFSET]()
+- [Ajustar PID]()
 
 ## Telemetría de entrada
 - Configuración del puerto serie 0 (UART1)
