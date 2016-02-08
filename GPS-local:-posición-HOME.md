@@ -6,8 +6,10 @@ Veamos un caso práctico de establecimient del HOME automática
 
 ```
 1.- El tracker está en modo telemetría.
+
 2.- Observo en el display la página del GPS.
     Está activado, y aún no recibe satélites.
+
 3.- Pasado unos segundos (o minutos), muestra fix de 8 satélites
     y coordenadas.
 
