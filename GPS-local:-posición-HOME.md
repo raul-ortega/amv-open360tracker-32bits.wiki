@@ -13,11 +13,12 @@ En una situación como la descrita es posible establecer la posición home media
 Veamos un ejemplo de establecimiento de la posición HOME:
 
 ```
-1.- El tracker está en modo telemetría, no coge satélites el GPS local y aparece el mensaje "HOME NOT SET"
+1.- El tracker está en modo telemetría, no coge satélites el GPS local y 
+    aparece el mensaje "HOME NOT SET"
 
 2.- Inyecto telemetría del simulador (o recibe la del aeromodelo).
 
-3.- Observo el display la pantalla de telemetría, y muestra 11 satélites, y da posición.
+3.- Observo en el display la pantalla de telemetría, y muestra 11 satélites, y da posición.
 
 4.- Pulso el botón una vez (una pulsación simple).
 
