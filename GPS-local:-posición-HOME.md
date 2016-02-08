@@ -10,6 +10,26 @@ Imaginemos que tenemos GPS LOCAL, y que el gps no coge los satélites preconfigu
 
 En una situación como la descrita es posible establecer la posición home mediante una pulsación simple del botón HOME. Con esa pulsación del botón, acpeto los 5 o 6 satélites que  está recibiendo el GPS local, fijándose la posición.
 
+Veamos un ejemplo de establecimiento de la posición HOME:
+
+```
+1.- El tracker está en modo telemetría, no coge satélites el GPS local y aparece el mensaje "HOME NOT SET"
+
+2.- Inyecto telemetría del simulador (o recibe la del aeromodelo).
+
+3.- Observo el display la pantalla de telemetría, y muestra 11 satélites, y da posición.
+
+4.- Pulso el botón una vez (una pulsación simple).
+
+5.- En el display se muestra "HOME SET <AIRCRAFT">
+
+6.- Le doy al gas del simulador (o iniciamos el despegue de nuestro aeromodelo).
+
+7.- El avión (virtual o real) se aleja y sobrepasa la distancia mínima.
+
+8.- Comienza el seguimiento.
+```
+
 **Resetear posición HOME**
 
 Para resetear la posición HOME mantenga pulsado durante 3 segundos o más el botón HOME.
