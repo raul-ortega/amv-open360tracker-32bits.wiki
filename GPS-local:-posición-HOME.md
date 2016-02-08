@@ -14,7 +14,7 @@ Veamos un caso práctico de establecimient del HOME automática
     y coordenadas.
 
 4.- Al pasar a la página de telemetría se muestra el mensaje
-    "HOME SET <GPS">
+    "HOME SET <GPS>
 
 5.- Le doy al gas del simulador (o iniciamos el despegue de nuestro aeromodelo).
 
