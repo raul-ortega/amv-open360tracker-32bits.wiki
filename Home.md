@@ -30,7 +30,7 @@
 - [Lista completa de parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
 
 ## Efecto EASING en servo tilt
-- Configuración
+- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Efecto-EASING-en-servo-Tilt)
 
 ## Display OLED
 - Instalación
