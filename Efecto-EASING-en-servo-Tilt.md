@@ -18,7 +18,7 @@ feature -easing
 
 **Parámetros de configuración**
 
-A continuación se detallasn los parámetros de configuración para ajustar el efecto easing:
+A continuación se detallasn los parámetros de configuración para ajustar el efecto easing (valores por defecto):
 
 ```
 set easing = 1
@@ -50,3 +50,7 @@ al final del recorrido.
 **Tiempo por paso: easing_milis**
 
 Es el tiempo en milisegundos que se emplea para completar cada paso. Por defecto su valor es 15. Si lo bajamos podríamos no obtener el efecto easing desado, y si lo subimos mucho el servo tilt tardaría demasiado tiempo en alcanzar la posición final si el número de pasos es alto.
+
+**Ángulo mínimo de aplicación: easing_min_angle**
+
+Es el valor en grados del ángulo mínimo a partir del cual se aplicará el efecto easing cuando está activado. Si la  diferencia entre el angulo en el que se encuentra nuestro objetivo (el aeromodelo) y el ángulo de partida en el que se encuentra el servo de TILT es menor que este valor, el efecto easing no se aplica, de este modo evitamos realizar muchos movimientos cuando sólo tenemos se necesita realizar uno solo en el que la inercia de la antena no ejercerá gran fuerza por su inercia al llegar a su destino.
