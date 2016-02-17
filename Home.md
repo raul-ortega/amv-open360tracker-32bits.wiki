@@ -33,12 +33,10 @@
 - [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Efecto-EASING-en-servo-Tilt)
 
 ## Display OLED
-- Instalación
 - Configuración
-- Página de inicio
-- Página de datos telemetría
-- Página de estado del GPS
-- Página de esatdo de la batería
+- Displays soportados
+- Funcionamiento
+- Fijar página
 
 ## GPS LOCAL
 - [Instalación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-instalaci%C3%B3n)
