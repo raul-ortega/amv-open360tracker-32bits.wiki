@@ -1,8 +1,8 @@
 
 
-    4   Telemetría FRSKY D (output)
-    8   Telemetría HOTT (salida)
-    16  Telemetría MSP (salida)
-    32  Telemetría SMARTPORT (FRSKY X, salida)
-    256 Telemetría MFD (salida)
-    512 Telemetría MAVLINK (salida)
+    4   FRSKY D (output)
+    8   HOTT (salida)
+    16  MSP (salida)
+    32  SMARTPORT (FRSKY X, salida)
+    256 MFD (salida)
+    512 MAVLINK (salida)
