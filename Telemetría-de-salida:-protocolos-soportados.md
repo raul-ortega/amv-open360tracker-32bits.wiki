@@ -1,8 +1,10 @@
+Los protocolos soportados en la telemetría de salida son:
 
+* FRSKY D
+* SMARTPORT (FRSKY X)
+* HOTT
+* MSP (Multiwii)
+* MFD
+* MAVLINK
 
-    4   FRSKY D (output)
-    8   HOTT (salida)
-    16  MSP (salida)
-    32  SMARTPORT (FRSKY X, salida)
-    256 MFD (salida)
-    512 MAVLINK (salida)
+Para más información consulte la sección ![Telemetría de salida: configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-configuraci%C3%B3n)
