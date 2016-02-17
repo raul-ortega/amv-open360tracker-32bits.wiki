@@ -66,6 +66,5 @@ H:    heading   A: heading destino
 HOME NOT SET
 ```
 
-**Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET <GPS>" ó "HOME SET <AIRCRAFT>".
- [Más información](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
+**Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET GPS" ó "HOME SET AIRCRAFT" [(Más información)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
