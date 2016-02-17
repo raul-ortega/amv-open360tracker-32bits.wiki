@@ -16,9 +16,22 @@ feature telemetry
 
 save
 
-serial puerto tipotelemetria 115200 57600 baudios 115200
+serial puerto funcióntelemetría baudrate1 baudrate2 baudratetelemetría baudrate4
 
 save
 ```
 
 El comando serial es similar a los comandos utilziados para activar el GPS o la telemetría de entrada. La diferencia está en el número de puerto, y la posición de campos a modificar.
+
+**Funciones de telemetría**
+
+Los posibles valores de función de telemetría de salida son:
+
+* 4   FRSKY D
+* 8   HOTT
+* 16  MSP
+* 32  SMARTPORT
+* 256 MFD
+* 512 MAVLINK
+
+En todos los casos, los únicos datos de telemetría que son exportados son: coordenadas GPS y altitud, salvo en MFD que transmite Distancia, Altitud y Azimut.
