@@ -38,6 +38,18 @@ PWM TILT: pulso en milisegundos del servo TILT
 
 Ésta información puede ser útil durante el proceso de configuración y testeo de los servos.
 
+**Página de calibración**
+
+Durante el tiempo que dura el proceso de calibración, se mostrará una página indicando que el proceso de calibración se ha iniciado.
+
+```
+PLEASE WAIT
+
+Calibrating mag ...
+```
+
+Esta página desaparecerá una vez que haya terminado.
+
 **Pagina de telemetría**
 
 Se muestra cuando el tracker no está en modo de configuración, y se encuentra a la espera de datos de telemetría procedentes de nuestro aeromodelo, o un simulador, por el puerto serie de entrada.
