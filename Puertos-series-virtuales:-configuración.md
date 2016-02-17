@@ -26,6 +26,9 @@ serial 30 256 115200 57600 9600 115200
 serial 31 0 115200 57600 0 115200
 ```
 El puerto serie 0 se asigna a la función 1 (telemetría de entrada) a 9600 baudios.
+
 El puerto serie 1 se asigna a la función 2 (gps local) a 9600 baudios.
+
 El puerto serie 30 se asigna a la función 256 (telemetría de salida MFD) a 9600 bauidos.
+
 El puerto serie 31 está sin asignar, valor 0.
