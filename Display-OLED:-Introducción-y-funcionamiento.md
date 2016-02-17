@@ -1,0 +1,48 @@
+Puede instalar un dispositivo OLDE en el antena tracker para visualizar bastante información, que le ayudará a monitorizar el estado del seguimiento de su aremodelo, decidir cuando es el mejor momento para iniciar el vuelo, monitorizar el estado de la batería, etc. En versiones futuras incluso podrá interactuar con el antena tracker para taréas básicas de configuración y ajuste.
+
+**Paginacíon**
+
+El display presenta información en diferentes páginas, que pueden permanecer fijas o alternarse de forma cíclica.
+
+* Página de inicio
+* Modo CLI (configuración).
+* Página de telemetría (entrada).
+* Estado del GPS Local.
+* Monitorización de la batería.
+
+**Página de inicio**
+
+Es la primera página que se visualiza durante la secuencia de arranque. En ella se muestra el número de versión del firmware, así como la controladora para la que se ha compilado.
+
+´´´
+AMV-OPEN360TRACKER
+V2.2.3 (effbc8f)
+NAZE
+´´´
+Esta página desaparece nada más completarse la secuencia de arranque, dando paso a la página de telemetría.
+
+**Página Modo CLI**
+
+La página se muestra durante el proceso de configuración en módo línea de comandos. La página es fija, no alternándose con ninguna otra página, y muestra la siguiente información:
+
+´´´
+CLI MODE
+
+H: heading de tracker
+A: heading de destino
+
+PWM PAN:  pulso en milisegundos del servo PAN
+PWM TILT: pulso en milisegundos del servo TILT
+´´´
+
+Ésta información puede ser útil durante el proceso de configuración y testeo de los servos.
+
+**Pagina de telemetría**
+
+Se muestra cuando el tracker no está en modo de configuración, y se encuentra a la espera de datos de telemetría procedentes de nuestro aeromodelo, o un simulador, por el puerto serie de entrada.
+
+En el título de la página mostrará el nombre del protocolo de telemetría de entrada configurado.
+
+
+El display persenta información 
+
