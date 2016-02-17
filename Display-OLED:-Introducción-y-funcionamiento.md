@@ -15,11 +15,11 @@ El display presenta información en diferentes páginas, que pueden permanecer f
 
 Es la primera página que se visualiza durante la secuencia de arranque. En ella se muestra el número de versión del firmware, así como la controladora para la que se ha compilado.
 
-´´´
+```
 AMV-OPEN360TRACKER
 V2.2.3 (effbc8f)
 NAZE
-´´´
+```
 Esta página desaparece nada más completarse la secuencia de arranque, dando paso a la página de telemetría.
 
 **Página Modo CLI**
