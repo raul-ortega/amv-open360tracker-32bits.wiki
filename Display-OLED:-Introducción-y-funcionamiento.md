@@ -25,7 +25,7 @@ Esta página desaparece nada más completarse la secuencia de arranque, dando pa
 
 La página se muestra durante el proceso de configuración en módo línea de comandos. La página es fija, no alternándose con ninguna otra página, y muestra la siguiente información:
 
-´´´
+```
 CLI MODE
 
 H: heading de tracker
@@ -33,7 +33,7 @@ A: heading de destino
 
 PWM PAN:  pulso en milisegundos del servo PAN
 PWM TILT: pulso en milisegundos del servo TILT
-´´´
+```
 
 Ésta información puede ser útil durante el proceso de configuración y testeo de los servos.
 
