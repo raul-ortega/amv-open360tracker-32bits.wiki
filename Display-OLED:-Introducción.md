@@ -89,7 +89,14 @@ Esta página será visible sólo si hemos activado la característica GPS durant
 La información que muestra la página es:
 
 ```
-
+GPS                  
+UUUUUUUUUUUUUU: Niveles de recepción de satélites
+Sats: satélites  Fix: Y/N
+La/Lon: Latitud/Longitud
+Spd: velocidad GPS      GC: curso sobre tierra
+RX: paquetes recibidos  ERRs: contador de errores (paquetes corruptos,perdidos, etc)
+Dt: delta (last time valid GPS data) TOs: timeouts
+!!!!9!r!!!!9!r...: log de entrada del contador de paquetes
 ```
 
 Cuando esta página está visible, se alterna de forma cíclica con el resto de páginas visibles, salvo que la hayamos fijado con una pulsación corta del botón de calibración.
