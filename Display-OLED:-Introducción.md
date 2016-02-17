@@ -78,5 +78,18 @@ H:    heading   A: heading destino
 HOME NOT SET
 ```
 
+Normalmente, cuando no están las funciones de GPS local y VBAT activadas, es la única página que se muestra cuando el antena tracker está a la espera de telemetría. Si alguna de las características citadas está activa, esta página se irá alternando de forma cíclica con el resto de páginas, salvo que la hayamos fijado con una pulsación corta del botón de calibración.
+
 **Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET GPS" ó "HOME SET AIRCRAFT" [(Más información)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
+**Pagina de GPS**
+
+Esta página será visible sólo si hemos activado la característica GPS durante la configuración.
+
+La información que muestra la página es:
+
+```
+
+```
+
+Cuando esta página está visible, se alterna de forma cíclica con el resto de páginas visibles, salvo que la hayamos fijado con una pulsación corta del botón de calibración.
