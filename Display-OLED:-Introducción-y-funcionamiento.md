@@ -66,5 +66,5 @@ H:    heading   A: heading destino
 HOME NOT SET
 ```
 
-Nota: cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET <GPS>" ó "HOME SET <AIRCRAFT>"
+**Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET <GPS>" ó "HOME SET <AIRCRAFT>"
 
