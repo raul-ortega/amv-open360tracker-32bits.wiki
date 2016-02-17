@@ -53,5 +53,18 @@ Alt: altitud  Dist: distancia
 H:   heading  A:    azimut
 ```
 
+Para el resto de protocolos de telemetría, la información mostrada es:
 
+```
+PROTOCOLO
+
+Sats: satélites
+Lat:  latitud
+Lon:  longitud
+Alt:  altitud   Dis: distancia
+H:    heading   A: heading destino
+HOME NOT SET
+```
+
+Nota: cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET <GPS>" ó "HOME SET <AIRCRAFT>"
 
