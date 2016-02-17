@@ -1,11 +1,12 @@
 Puede instalar un dispositivo OLDE en el antena tracker para visualizar bastante información, que le ayudará a monitorizar el estado del seguimiento de su aremodelo, decidir cuando es el mejor momento para iniciar el vuelo, monitorizar el estado de la batería, etc. En versiones futuras incluso podrá interactuar con el antena tracker para taréas básicas de configuración y ajuste.
 
-**Paginacíon**
+**Paginación**
 
 El display presenta información en diferentes páginas, que pueden permanecer fijas o alternarse de forma cíclica.
 
 * Página de inicio
 * Modo CLI (configuración).
+* Págian de calibración.
 * Página de telemetría (entrada).
 * Estado del GPS Local.
 * Monitorización de la batería.
@@ -43,6 +44,14 @@ Se muestra cuando el tracker no está en modo de configuración, y se encuentra 
 
 En el título de la página mostrará el nombre del protocolo de telemetría de entrada configurado.
 
+En el caso de tener configurada la telemetría MFD, la información mostrada es:
 
-El display persenta información 
+```
+MFD
+
+Alt: altitud  Dist: distancia
+H:   heading  A:    azimut
+```
+
+
 
