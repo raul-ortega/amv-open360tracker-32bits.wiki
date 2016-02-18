@@ -11,7 +11,7 @@ El display presenta información en diferentes páginas, que pueden permanecer f
 * Estado del GPS Local.
 * Monitorización de la batería.
 
-**Página de inicio**
+**INICIO**
 
 Es la primera página que se visualiza durante la secuencia de arranque. En ella se muestra el número de versión del firmware, así como la controladora para la que se ha compilado.
 
@@ -38,7 +38,7 @@ PWM TILT: pulso en milisegundos del servo TILT
 
 Ésta información puede ser útil durante el proceso de configuración y testeo de los servos.
 
-**Página de calibración**
+**CALIBRACIÓN**
 
 Durante el tiempo que dura el proceso de calibración, se mostrará una página indicando que el proceso de calibración se ha iniciado.
 
@@ -50,7 +50,7 @@ Calibrating mag ...
 
 Esta página desaparecerá una vez que haya terminado.
 
-**Pagina de telemetría**
+**TELEMETRÍA**
 
 Se muestra cuando el tracker no está en modo de configuración, y se encuentra a la espera de datos de telemetría procedentes de nuestro aeromodelo, o un simulador, por el puerto serie de entrada.
 
@@ -82,7 +82,7 @@ Normalmente, cuando no están las funciones de GPS local y VBAT activadas, es la
 
 **Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET GPS" ó "HOME SET AIRCRAFT" [(Más información)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
-**Pagina de GPS**
+**GPS LOCAL**
 
 Esta página será visible sólo si hemos activado la característica GPS durante la configuración.
 
@@ -100,3 +100,16 @@ Dt: delta (last time valid GPS data) TOs: timeouts
 ```
 
 Cuando esta página está visible, se alterna de forma cíclica con el resto de páginas visibles, salvo que la hayamos fijado con una pulsación corta del botón de calibración.
+
+**BATERÍA**
+
+La página de monitorización del estado de la batería será visible si hemos activado la característica VBAT. Cuando está visible, la página se alterna de forma cíclica con el resto de págians, salvo que haya sido fijada con una pulsación del botón de calibración.
+
+En ésta página se muestran los siguienes datos:
+
+```
+BATTERY
+Volts: voltaje  Cells: número de celdas
+█████████████:::::: nivel de la batería
+```
+
