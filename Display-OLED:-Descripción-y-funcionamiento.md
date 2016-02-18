@@ -119,3 +119,6 @@ Volts: voltaje  Cells: número de celdas
 █████████████:::::: nivel de la batería
 ```
 
+**FIJAR PÁGINAS**
+
+Para obtener información sobre cómo fijar las páginas, visite la sección [Botón de calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-Calibraci%C3%B3n)
