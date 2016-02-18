@@ -34,10 +34,9 @@
 
 ## Display OLED
 - [Descripción y funcionamiento](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Descripci%C3%B3n-y-funcionamiento)
-- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Configuraci%C3%B3n)
 - [Hardware soportado](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-hardware-soportado)
+- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Configuraci%C3%B3n)
 
-- Fijar página
 
 ## GPS LOCAL
 - [Instalación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-instalaci%C3%B3n)
