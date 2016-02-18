@@ -11,6 +11,7 @@ El display presenta información en diferentes páginas, que pueden permanecer f
 * Estado del GPS Local.
 * Monitorización de la batería.
 
+
 **INICIO**
 
 Es la primera página que se visualiza durante la secuencia de arranque. En ella se muestra el número de versión del firmware, así como la controladora para la que se ha compilado.
@@ -22,7 +23,8 @@ NAZE
 ```
 Esta página desaparece nada más completarse la secuencia de arranque, dando paso a la página de telemetría.
 
-**Página Modo CLI**
+
+**MODO CLI**
 
 La página se muestra durante el proceso de configuración en módo línea de comandos. La página es fija, no alternándose con ninguna otra página, y muestra la siguiente información:
 
@@ -38,6 +40,7 @@ PWM TILT: pulso en milisegundos del servo TILT
 
 Ésta información puede ser útil durante el proceso de configuración y testeo de los servos.
 
+
 **CALIBRACIÓN**
 
 Durante el tiempo que dura el proceso de calibración, se mostrará una página indicando que el proceso de calibración se ha iniciado.
@@ -49,6 +52,7 @@ Calibrating mag ...
 ```
 
 Esta página desaparecerá una vez que haya terminado.
+
 
 **TELEMETRÍA**
 
@@ -82,6 +86,7 @@ Normalmente, cuando no están las funciones de GPS local y VBAT activadas, es la
 
 **Nota:** Cuando se ha establecido la posición home puede mostrar los mensajes "HOME SET GPS" ó "HOME SET AIRCRAFT" [(Más información)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
+
 **GPS LOCAL**
 
 Esta página será visible sólo si hemos activado la característica GPS durante la configuración.
@@ -100,6 +105,7 @@ Dt: delta (last time valid GPS data) TOs: timeouts
 ```
 
 Cuando esta página está visible, se alterna de forma cíclica con el resto de páginas visibles, salvo que la hayamos fijado con una pulsación corta del botón de calibración.
+
 
 **BATERÍA**
 
