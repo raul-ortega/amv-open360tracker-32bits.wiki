@@ -41,4 +41,4 @@ Las opciones se van desplazando de forma cíclilca, una vez que se alcanza la ú
 
 El siguiente vídeo tutorial muestra como funciona el menú de configuración:
 
-[![http://i.ytimg.com/vi/FiNri-kZMuA/mqdefault.jpg](http://i.ytimg.com/vi/ApSv6SFkbRE/mqdefault.jpg)](https://www.youtube.com/watch?v=BrhzeVH2iJo)
+[![http://i.ytimg.com/vi/FiNri-kZMuA/mqdefault.jpg](https://www.youtube.com/watch?v=FiNri-kZMuA)
