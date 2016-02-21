@@ -60,8 +60,8 @@
 - Configuración
 
 ## Botones
-- [Calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-Calibraci%C3%B3n)
-- [Home](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
+- [Botón de MENU](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-Men%C3%BA-de-configuraci%C3%B3n)
+- [Botón HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 - [Menu de configuración en display](#)
 
 
