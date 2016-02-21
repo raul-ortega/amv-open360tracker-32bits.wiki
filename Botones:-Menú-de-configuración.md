@@ -1,7 +1,8 @@
 El botón de configuración tiene las siguietnes funciones:
 
 * Fijar páginas en el display.
-* Entrar en el menú de configuración y navegar por las opciones.
+* Entrar en el menú de configuración.
+* Navegar por las opciones del menú de configuración.
 
 **FIJAR PÁGINAS EN EL DISPLAY**
 
@@ -32,3 +33,12 @@ Para entrar en el menú de configuración debe mantener pulsado el botón de con
 
 Para salir del menú, si no desea aplicar ninguna configuación, vuelva a pulsar el botón de configuración durante algo más de un segundo y medio.
 
+**NAVEGAR POR LAS OPCIONES DEL MENÚ DE CONFIGURACIÓN**
+
+Mediante pulsaciones cortas de un segundo o menos, las opciones del menú de configuración irán desplazándose hacia arriba.
+
+Las opciones se van desplazando de forma cíclilca, una vez que se alcanza la última opción, la siguiente pulsación mostrará en primera posición la primera de las opciones.
+
+El siguiente vídeo tutorial muestra como funciona el menú de configuración:
+
+[![http://i.ytimg.com/vi/FiNri-kZMuA/mqdefault.jpg](http://i.ytimg.com/vi/ApSv6SFkbRE/mqdefault.jpg)](https://www.youtube.com/watch?v=BrhzeVH2iJo)
