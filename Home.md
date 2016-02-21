@@ -35,7 +35,7 @@
 ## Display OLED
 - [Descripción y funcionamiento](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Descripci%C3%B3n-y-funcionamiento)
 - [Hardware soportado](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-hardware-soportado)
-- [Activar/Desactivar el display](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Configuraci%C3%B3n)
+- [Activar/Desactivar el display](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Activar-desactivar-el-display)
 - [Menú de configuración](#)
 
 
