@@ -21,7 +21,7 @@ Cuando se da por primera vez la primera pulsación, si en ese momento ya estába
 
 Y si estábamos visualiando otra página, por ejemplo GPS, al dar la primera pulsación se pasa a la página de telemetría directamente, y se queda fija.
 
-**MENÚ DE CONFIGURACIÓN EN EL DISPLAY**
+**ENTRAR EN EL MENÚ DE CONFIGURACIÓN**
 
 El sistema antena tracker provee un menú de configuración en el display OLED, a través de cual podrá realizar taréas básicas de configuración:
 
