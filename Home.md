@@ -62,7 +62,6 @@
 ## Botones
 - [Botón MENU](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-Men%C3%BA-de-configuraci%C3%B3n)
 - [Botón HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Bot%C3%B3n:-HOME)
-- [Menu de configuración en display](#)
 
 
 
