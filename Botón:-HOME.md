@@ -5,7 +5,7 @@ El botón HOME tiene las siguientes funciones:
 
 **ESTABLECER/RESETEAR LA POSICIÓN HOME**
 
-Para obtener información sobre como establecer y resetar la posición de HOME del tracker, consulte la sección: []
+Para obtener información sobre como establecer y resetar la posición de HOME del tracker, consulte la sección: [ESTABLECER POSICIÓN HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
 **SELECCIONAR OPCIONES DEL MENÚ DE CONFIGURACIÓN**
 
