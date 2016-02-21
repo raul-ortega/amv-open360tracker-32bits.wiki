@@ -127,3 +127,4 @@ Para obtener información sobre cómo fijar las páginas, visite la sección [Bo
 
 **MENÚ DE CONFIGURACIÓN**
 
+Para obtener información sobre como utilizar el menú de configuración, consulte la sección - [Botón MENU](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-MEN%C3%9A)
