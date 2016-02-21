@@ -1,0 +1,34 @@
+El botón de configuración tiene las siguietnes funciones:
+
+* Fijar páginas en el display.
+* Entrar en el menú de configuración y navegar por las opciones.
+
+**FIJAR PÁGINAS EN EL DISPLAY**
+
+Si desea observar con detenimientO la información de alguna de las páginas, pulsando el botón de configuración podemos fijar la página que deseemos:
+
+```
+1a pulsación: fija la página de datos de telemetría.
+2a pulsación: fija la página estado del GPS (si está activada la característica).
+3a pulsación: fija la página de estado de la batería (si está activada la característica).
+4a pulsación: vuelve a la paginación cíclica.
+```
+
+Si alguna característica no está activa, por ejemplo solo tenemos telemetría y gps, el número de pulsaciones a realizar es menor.
+
+Cuando se da por primera vez la primera pulsación, si en ese momento ya estábamos en telemetría , la página parpadea una vez, y se queda fijada.
+
+Y si estábamos visualiando otra página, por ejemplo GPS, al dar la primera pulsación se pasa a la página de telemetría directamente, y se queda fija.
+
+**MENÚ DE CONFIGURACIÓN EN EL DISPLAY**
+
+El sistema antena tracker provee un menú de configuración en el display OLED, a través de cual podrá realizar taréas básicas de configuración:
+
+* Activar/desactivar características (monitorización de batería, gsp, puertos virtuales...).
+* Seleccionar parámetros de comunicaciones (protocolo de telemetría, baudrate, etc...)
+* Calibrar sensores (magentómetro, etc.).
+
+Para entrar en el menú de configuración debe mantener pulsado el botón de configuración durante algo más de un segundo y medio. Al soltarlo se mostrará la página principal del menú de configuración.
+
+Para salir del menú, si no desea aplicar ninguna configuación, vuelva a pulsar el botón de configuración durante algo más de un segundo y medio.
+
