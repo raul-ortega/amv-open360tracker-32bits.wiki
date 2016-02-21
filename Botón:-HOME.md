@@ -9,8 +9,6 @@ Para obtener información sobre como establecer y resetar la posición de HOME d
 
 **SELECCIONAR OPCIONES DEL MENÚ DE CONFIGURACIÓN**
 
-**NAVEGAR POR LAS OPCIONES DEL MENÚ DE CONFIGURACIÓN**
-
 Cuando se está visualizando el menú de configuración en el display, mediante una pulsación corta de un segundo o menos del botón HOME, se seleccionará la opción activa.
 
 En el siguiente vídeo tutorial se explica como usar los botones MENU y HOME con el menú de configuración:
