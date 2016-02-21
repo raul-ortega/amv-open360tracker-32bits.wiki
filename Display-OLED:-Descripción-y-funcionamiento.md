@@ -1,4 +1,6 @@
-Puede instalar un dispositivo OLDE en el antena tracker para visualizar bastante información, que le ayudará a monitorizar el estado del seguimiento de su aremodelo, decidir cuando es el mejor momento para iniciar el vuelo, monitorizar el estado de la batería, etc. En versiones futuras incluso podrá interactuar con el antena tracker para taréas básicas de configuración y ajuste.
+Puede instalar un dispositivo OLDE en el antena tracker para visualizar bastante información, que le ayudará a monitorizar el estado del seguimiento de su aremodelo, decidir cuando es el mejor momento para iniciar el vuelo, monitorizar el estado de la batería, etc.
+
+Además, podrá interactuar con el antena tracker para taréas básicas de configuración y ajuste accionando los botones MENU y HOME.
 
 **Paginación**
 
@@ -122,3 +124,6 @@ Volts: voltaje  Cells: número de celdas
 **FIJAR PÁGINAS**
 
 Para obtener información sobre cómo fijar las páginas, visite la sección [Botón de calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-Calibraci%C3%B3n)
+
+**MENÚ DE CONFIGURACIÓN**
+
