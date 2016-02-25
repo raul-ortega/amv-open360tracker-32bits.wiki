@@ -62,5 +62,5 @@
 - [Botón HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-HOME)
 
 ## Diseños para impresión 3D
-- Ivan_Cillo (Thingiverse)
+- [Ivan_Cillo (Thingiverse)](http://www.thingiverse.com/thing:1367337)
 
