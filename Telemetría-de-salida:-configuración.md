@@ -27,11 +27,12 @@ El comando serial es similar a los comandos utilziados para activar el GPS o la 
 
 Los posibles valores de función de telemetría de salida son:
 
-* 4   FRSKY D
-* 8   HOTT
-* 16  MSP
-* 32  SMARTPORT
 * 256 MFD
 * 512 MAVLINK
+* 1024 NMEA
 
-En todos los casos, los únicos datos de telemetría que son exportados son: coordenadas GPS y altitud, salvo en MFD que transmite Distancia, Altitud y Azimut.
+Los datos exportados son coordenadas GPS, altitud y número de satélites, salvo en MFD que transmite Distancia, Altitud y Azimut.
+
+En el caso de NMEA se exporta también el dato del rumbo del areomodelo (heading o course) y velocidad.
+
+Para MAVLINK también se envía los datos de attitude (Pith, Roll y Yaw).
