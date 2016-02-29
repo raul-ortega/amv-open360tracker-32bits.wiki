@@ -36,3 +36,12 @@ Los datos exportados son coordenadas GPS, altitud y número de satélites, salvo
 En el caso de NMEA se exporta también el dato del rumbo del areomodelo (heading o course) y velocidad.
 
 Para MAVLINK también se envía los datos de attitude (Pith, Roll y Yaw).
+
+
+**Aplicaciones externas soportadas**
+
+La telemetría de salida está testada por los usuarios de la comunidad a partir de la versión 3.3.3 con las siguientes aplicaciones:
+
+* Mission Planner (mavlink)
+* Droid Planner / Tower (mavlink)
+* Oruxmpas (NMEA)
