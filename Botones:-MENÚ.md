@@ -3,6 +3,7 @@ El botón de configuración tiene las siguietnes funciones:
 * Fijar páginas en el display.
 * Entrar en el menú de configuración.
 * Navegar por las opciones del menú de configuración.
+* Trimar (decrementar) el valor del offset trim durante el eguimiento.
 
 **FIJAR PÁGINAS EN EL DISPLAY**
 
@@ -48,3 +49,9 @@ Para seleccionar la opción de menú activa, realice una pulsación corta con el
 El siguiente vídeo tutorial muestra como funciona el menú de configuración:
 
 [![ScreenShot](http://i.ytimg.com/vi/FiNri-kZMuA/mqdefault.jpg)](https://www.youtube.com/watch?v=FiNri-kZMuA)
+
+**TRIMAR EL VALOR DEL OFFSET**
+
+Cuando se rebasa la distáncia mínima a partir de la cual se inicia el seguimiento, el botón de configuración pasa a tener la función de **decremento** del valor de trimado del offset.
+
+El trimado del offset permite ajustar entre -20º y 20º la dirección hacia la que apunta la antena. Esto permite un mejor ajuste en el caso de que al montar la antena esta haya quedado un poco desviada.
