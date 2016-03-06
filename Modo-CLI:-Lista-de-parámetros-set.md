@@ -66,7 +66,7 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **home_min_sats:** Es el número de satélites mínimo a partir del cual se establece la posición HOME. Si el número de satélites es menor que ese número, no se activará la posición HOME. Este parámetro afecta tanto si la posición HOME es tomada a partir de los datos de telemetría de entrada, como si se toma del GPS local cuando está activado.
 
-* **BATERÍA**
+**BATERÍA**
 
 * **vbat_scale:** - Sirve para ajustar el valor de voltaje mostrado. Ajusta este valor hasta que el voltaje medido coincida con el voltaje mostrado.
 
