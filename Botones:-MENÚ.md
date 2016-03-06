@@ -52,11 +52,11 @@ El siguiente vídeo tutorial muestra como funciona el menú de configuración:
 
 **TRIMAR EL VALOR DEL OFFSET**
 
-Cuando se rebasa la distáncia mínima a partir de la cual se inicia el seguimiento, el botón de configuración pasa a tener la función de **decremento** del valor de trimado del offset.
+Cuando se rebasa la distáncia mínima a partir de la cual se inicia el seguimiento, el botón MENÚ pasa a tener la función de **decremento** del valor de trimado del offset.
 
 El trimado del offset permite ajustar entre -20º y 20º la dirección hacia la que apunta la antena. Esto permite un mejor ajuste en el caso de que al montar la antena esta haya quedado un poco desviada.
 
-Conviene ajustarlo cuando el avión está volando lejos, con cada pulsación del botón de configuración se resta un grado a la dirección (heading) hacia la que en ese momento apunta la antena.
+Conviene ajustarlo cuando el avión está volando lejos, con cada pulsación del botón MENÚ se resta un grado a la dirección (heading) hacia la que en ese momento apunta la antena.
 
 En la página de telemetría del display OLED, se muestra con encabezado Of: el valor actual del parámetro offset_trim.
 
