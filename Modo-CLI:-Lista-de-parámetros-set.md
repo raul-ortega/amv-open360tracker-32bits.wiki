@@ -66,6 +66,16 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **home_min_sats:** Es el número de satélites mínimo a partir del cual se establece la posición HOME. Si el número de satélites es menor que ese número, no se activará la posición HOME. Este parámetro afecta tanto si la posición HOME es tomada a partir de los datos de telemetría de entrada, como si se toma del GPS local cuando está activado.
 
+* **BATERÍA**
+
+* **vbat_scale:** - Sirve para ajustar el valor de voltaje mostrado. Ajusta este valor hasta que el voltaje medido coincida con el voltaje mostrado.
+
+* **vbat_max_cell_voltage:** Voltáje máximo por celda. Se utiliza para auto detectar el voltaje de la batería en unidades de 0.1 voltio. Por ejemplo, para 4.3 voltios se indica 43.
+
+* **vbat_warning_cell_voltage:**  Voltaje por celda a partir del cual se activa la alarma correspondiente (buzzer). Se indica en las mismas unidades que vbat_max_cell_voltage. Por ejmplo, para 3.5 voltios indicar 35.
+
+* **vbat_min_cell_voltage:** Voltaje mínimo por celda, a partir del cual se considera la batería agotada, activándose la alarma correspondiente (buzzer).  Se indica en las mismas unidades que vbat_max_cell_voltage. Por ejmplo, para 3.3 voltios indicar 33.
+
 **BOTONES**
 
 * **min_logic_level:** Ajusta la respuesta de los botones. Al pulsar un botón es posible es posible que su respuesta no sea exacta, pudiendo oscilar. Aumentando el valor de este parámetro (por defecto a 15), permite aumentar la estabilidad del valor lógico 1.
