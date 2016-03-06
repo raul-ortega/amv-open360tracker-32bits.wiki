@@ -65,3 +65,7 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 * **gps_provider:** Puede tomar los valroes NMEA o UBLOX.
 
 * **home_min_sats:** Es el número de satélites mínimo a partir del cual se establece la posición HOME. Si el número de satélites es menor que ese número, no se activará la posición HOME. Este parámetro afecta tanto si la posición HOME es tomada a partir de los datos de telemetría de entrada, como si se toma del GPS local cuando está activado.
+
+**BOTONES**
+
+* **min_logic_level:** Ajusta la respuesta de los botones. Al pulsar un botón es posible es posible que su respuesta no sea exacta, pudiendo oscilar. Aumentando el valor de este parámetro (por defecto a 15), permite aumentar la estabilidad del valor lógico 1.
