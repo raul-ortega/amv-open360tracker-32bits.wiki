@@ -80,7 +80,7 @@ Sats: satélites
 Lat:  latitud
 Lon:  longitud
 Alt:  altitud   Dis: distancia
-H:    heading   A: heading destino
+H:    heading   A: heading destino   Of: trimado del offset
 HOME NOT SET
 ```
 
