@@ -31,9 +31,11 @@ set easing_milis = 15
 
 Están disponibles 3 tipos de efecto easing, elija y configure el efecto que más se adecúea a la configuración de su antena tracker:
 
-1: Easing OutQrt
-2: Easing OutCirc
-3: Easing InOutQrt
+**1: Easing OutQuart
+
+**2: Easing OutCirc
+
+**3: Easing OutExpo
 
 Ver más información sobre las [funciones de efecto easing](http://www.gizma.com/easing/)
 
