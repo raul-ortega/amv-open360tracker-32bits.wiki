@@ -16,7 +16,7 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **tilt90:** Valor del pulso en milisegundos para que el servo tilt se posicione en el ángulo 90.
 
-* **easing:** Puede tomar valores 1 (efecto easing out-quart) ó 2 (efecto easing out-circ). Para activar el efecto amortiguación es obligatorio ejecutar el comando **feature easing** durante la configuración. Cuando está activo el servo de tilt se mueve acelerando al principio del movimiento, y desacelarando al alcanzar el ángulo final, consiguiendo así un efecto de amortiguación. Muy útil si usas antenas muy pesadas.
+* **easing:** Puede tomar valores 1 (efecto ease out-quart), 2 (efecto ease out-circ) y 3 (efecto ease out-expo. Para activar el efecto amortiguación es obligatorio ejecutar el comando **feature easing** durante la configuración. Cuando está activo el servo de tilt se mueve acelerando al principio del movimiento, y desacelarando al alcanzar el ángulo final, consiguiendo así un efecto de amortiguación. Muy útil si usas antenas muy pesadas.
 
 * **easing_steps:** Número de pasos (movimientos) para alcanzar el ángulo final aplicando el efecto de amortiguación. Usa un valor entre 40 y 60 para comprobar su efecto.
 
@@ -36,6 +36,8 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
 
 * **offset:** Si montas la placa controladora de modo que no apunte hacia el frente, ajusta este valor tantos grados como sea necesario (de 1 a 360º).
 
+* **offset_trim:** Este parámetro hace un ajuste más fino del valor offset. Su valor puede oscilar entre los -20 y 20 grados. Es configurable mediante los botones de calibración y home durante el seguimiento. Su finalidad es poder afinar la dirección de la antena en pleno vuelo para conseguir una mejor señal, pues la antena al montarla podría estar desviada ligeramnete, y este parámetro ayuda a un ajuste más exacto.
+
 * **mag_declination:** Consulta el valor que se corresponde con tu zona de vuelo en [http://www.magnetic-declination.com/](http://www.magnetic-declination.com/). Ejemplo, si la declinación magnética es 2º7 el valor a introducier es 207. Para 6º24 es 624.
 
 **TELEMETRÍA DE ENTRADA**
@@ -48,7 +50,7 @@ Esta es la lista completa de los parámetros que pueden ser configurados mediant
     - 32:  RVOSD
     - 64:  FrSKY D
     - 128: FrSKY X (Smart Port)
-    - 256:	LTM
+    - 256: LTM
 
 * **telemetry_baud:** Es el valor de los baudios a los que se va a recibir los datos de telemetría, o los baudios a los que nos comunicamos con el tracker en modo CLI. Por defecto tiene el valor 2 (9600 bauds) y acepta valores entre 1 (4800 bauds) y 6 (250000 bauds).
 
