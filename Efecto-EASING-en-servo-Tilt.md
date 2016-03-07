@@ -31,6 +31,8 @@ set easing_milis = 15
 
 Están disponibles 3 tipos de efecto easing, elija y configure el efecto que más se adecúea a la configuración de su antena tracker:
 
+![Easing functions](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/img/easing.png)
+
 1: Easing OutQuart
 
 2: Easing OutCirc
