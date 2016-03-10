@@ -64,4 +64,6 @@ Para **incrementar** el valor se usa el **botón HOME**.
 
 El valor del parámetro offset_trim es guardado en memoria de forma permanente, aunque reiniciemos el tracker el valor no se reiniciado, recordándose el último valor guardado.
 
+**SALIR DEL MODO TRIMADO DE OFFSET**
 
+Una se haya tirmado el offset, para salir del modo trimado realizar una pulsación larga (2 segundos o más) en el botón HOME, de este modo los botones vuelvan a tener las funciones de fijar páginas del display, de menú de configuración y de reseteo de la posición HOME.
