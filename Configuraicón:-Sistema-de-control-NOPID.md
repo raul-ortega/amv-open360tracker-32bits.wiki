@@ -7,7 +7,7 @@ Si usas un servo lento, este sistema podría mejorar el seguimiento del tracker,
 
 **FUNCIONAMIENTO**
 
-El sistema realiza corrige de forma proporcional la difercia entre el heading del tracker y el heading del aeromodelo, mapeando dicha diferencia sobre un rango de pulsos PWM para el servo en base a los valores de los parámetros de configuración.
+El sistema corrige de forma proporcional la difercia entre el heading del tracker y el heading del aeromodelo, mapeando dicha diferencia sobre un rango de pulsos PWM para el servo en base a los valores de los parámetros de configuración.
 
 Cuando el ángulo a recorrer entre el heading del tracker y el heading del avión es grande, el tracker se mueve rápido, y cuando es más pequeño, más lento se va moviendo, y ese movimiento se realiza siempre de forma proporcional, de modo que no se producen oscilaciones, pues nunca se rebasa el destino.
 
