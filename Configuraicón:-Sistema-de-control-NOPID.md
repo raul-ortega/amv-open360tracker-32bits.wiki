@@ -24,13 +24,13 @@ feature -nopid
 
 A continuación se listan los parámetros exclusivos para configurar el sistema de control de servo pan:
 
-- **nopid_min_delta:** Angulo mínimo en grados entre el heading del tracker y el del aeromodelo, si es mayor que este ángulo movemos el tracker.
+- **nopid_min_delta:** Este valor es el ángulo mínimo en grados entre el heading del tracker y el del aeromodelo. Si la diferancia es mayor movemos el tracker. 
 
-- **nopid_map_angle:** Ángulo en grados a partir del cual se empieza a mapear el error del ángulo al gradiente de pulsos.
+- **nopid_max_speed:** Cantidad máxima en milisegundos que hay que incrementar el pulso del PAN_0 para que se mueva. Cuanto mayor sea este valor, más rápidos serán los movimientos, y cuanto menor sea este valor, más lento serán los movimientos.
 
-- **nopid_max_speed:** Cantidad máxima en milisegundos que hay que incrementar el pulso del PAN_0 para que se mueva.
+- **nopid_map_angle:** El pulso enviado al servo pan se calcula como una función de mapeo entre 0 y el valor (grados) inicado en este parámetro. Si la diferencia entre el heading del tracker y el del aeromodelo es igual o mayor que este ángulo, se incrementa el pulso el valor indicado en nopid_max_speed. Si la diferencia es menor, entonces se calcula el valor de incremento como una función de mapeo, donde el incremento mínimo es 0 y el máximo es nopid_max_speed. Cuanto mayor sea el valor de este parámetro, más lento y suave será el movimiento. Cuanto menor sea el valor, más rápido y bruscos serán los movimientos.
 
-Además, habrá de tenerse es siguiente parámetro:
+Además, habrá de tenerse en cuenta el siguiente parámetro:
 
 - **min_pan_speed:** Cantidad mínima en milisegundos que hay que incrementar el pulso (pan0) para que se mueva el servo. 
 
