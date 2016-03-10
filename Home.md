@@ -14,7 +14,7 @@
 - [Calibración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-calibraci%C3%B3n-del-magnet%C3%B3metro)
 - [Ajustar OFFSET](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-OFFSET)
 - [Ajustar PID](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-PID)
-- [Sistema de control NO PIDs]()
+- [Sistema de control NOPID]()
 
 ## Telemetría de entrada
 - [Protocolos soportados](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-entrada:-protocolos-soportados)
