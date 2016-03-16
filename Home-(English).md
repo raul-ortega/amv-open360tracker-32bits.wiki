@@ -22,46 +22,45 @@
 - [Protocol selection](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-entrada:-selecci%C3%B3n-del-protocolo)
 
 ##  CLI mode
-- [Entering CLI mode](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-entrar-en-modo-CLI)
-- [Changing parameter values](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-modificar-par%C3%A1metros)
-- [Save setting](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-salvar-los-cambios)
+- [Enter CLI mode](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-entrar-en-modo-CLI)
+- [Parameter settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-modificar-par%C3%A1metros)
+- [Save settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-salvar-los-cambios)
 - [Default settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-configuraci%C3%B3n-por-defecto)
-- [Enabling/Disabling features](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-comando-feature)
-- [Ayuda](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-ayuda)
-- [Lista completa de parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
+- [Enable/Disable features](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-comando-feature)
+- [Help](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-ayuda)
+- [Full list of parameters](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
 
-## Efecto EASING en servo tilt
+## EASING effect on tilt servo
 - [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Efecto-EASING-en-servo-Tilt)
 
-## Display OLED
-- [Descripción y funcionamiento](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Descripci%C3%B3n-y-funcionamiento)
-- [Hardware soportado](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-hardware-soportado)
-- [Activar/Desactivar el display](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Activar-desactivar-el-display)
+## OLED display
+- [Description and operation](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Descripci%C3%B3n-y-funcionamiento)
+- [Supported hardware](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-hardware-soportado)
+- [Enable/Disable display](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Display-OLED:-Activar-desactivar-el-display)
 
-## GPS LOCAL
-- [Instalación](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-instalaci%C3%B3n)
-- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-configuraci%C3%B3n)
-- [Establecimiento de la posición HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
+## Local GPS
+- [Installation](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-instalaci%C3%B3n)
+- [Settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-configuraci%C3%B3n)
+- [Set HOME position](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/GPS-local:-posici%C3%B3n-HOME)
 
-## Telemetría de salida: conversión de protocolos
-- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-configuraci%C3%B3n)
-- [Protocolos soportados](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-protocolos-soportados)
-- Controlar otrs mecánicas: FMD
-- Conectar con app Android: Mavlink
+## Telemetry output: protocol translation
+- [Settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-configuraci%C3%B3n)
+- [Supported protocols](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Telemetr%C3%ADa-de-salida:-protocolos-soportados)
+- Case of use: FMD
+- Case of use: Mavlink
 
-## Puertos serie virtuales
+## Virtual serial ports
 - [Configuración y asignación de funciones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-series-virtuales:-configuraci%C3%B3n)
 - [Conexiones](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Puertos-serie-virtuales:-conexi%C3%B3n)
 
-## Monitorización de la batería
-- Voltaje
-- Consumo
-- Configuración
+## Battery monitoring
+- Voltage level
+- Settings
 
-## Botones
-- [Botón MENU](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-MEN%C3%9A)
-- [Botón HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-HOME)
+## Buttons
+- [MENU](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-MEN%C3%9A)
+- [HOME](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-HOME)
 
-## Diseños para impresión 3D
+## 3D Frames
 - [Ivan_Cillo (Thingiverse)](http://www.thingiverse.com/thing:1367337)
 
