@@ -10,9 +10,9 @@
 
 ## Settings
 - [Entering CLI mode](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-intrar-en-modo-CLI)
-- [Setting the pan0](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-pan0)
+- [pan0 setting](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-pan0)
 - [Callibrating](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-calibraci%C3%B3n-del-magnet%C3%B3metro)
-- [Setting the OFFSET](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-OFFSET)
+- [OFFSET setting](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-OFFSET)
 - [Setting the PID](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraci%C3%B3n:-ajustar-PID)
 - [NOPID controll system](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Configuraic%C3%B3n:-Sistema-de-control-NOPID)
 
@@ -23,7 +23,7 @@
 
 ##  CLI mode
 - [Entering CLI mode](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-entrar-en-modo-CLI)
-- [S](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-modificar-par%C3%A1metros)
+- [Changing parameter values](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-modificar-par%C3%A1metros)
 - [Save setting](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-salvar-los-cambios)
 - [Default settings](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-configuraci%C3%B3n-por-defecto)
 - [Enabling/Disabling features](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-comando-feature)
