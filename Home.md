@@ -1,5 +1,5 @@
 Welcome to the wiki of amv-open360tracker:
 
-**[Español (Spanish)]()
+[Español (Spanish)](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Home-(Spanish))
 
-**[Inglés (English)]()
+[Inglés (English)]()
