@@ -25,3 +25,6 @@ Ajuste de la frecuencia de estimaicón:
 ``
 set eps_frequency=250 (valor por defecto)
 ``
+
+**Activar/Desactivar desde el menú en display OLED**
+
