@@ -32,7 +32,7 @@
 
 ## EPS (Sistema de Posición Estimada)
 - [Descripción y funcionamiento](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/EPS:-Descripci%C3%B3n-y-funcionamiento)
-- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-configuraci%C3%B3)
+- [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/EPS:-Configuraci%C3%B3n)
 
 ## Efecto EASING en servo tilt
 - [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Efecto-EASING-en-servo-Tilt)
