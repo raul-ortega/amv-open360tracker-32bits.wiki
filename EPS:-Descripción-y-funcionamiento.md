@@ -16,7 +16,7 @@ Cuanto mayor sea la frecuencia a la que se reciben posiciones desde la telemetr�
 
 Además, el sistema EPS realiza un proceso de muestreo y estimación cíclico, y vuelve a realizar estimación si no recibe desde el aeromodelo una nueva posición transcurrido un tiempo determinado (también configurable por el usuario). Si el tiempo entre dos posiciones lo dividimos en intervalos regulares de 250 milisegundos, por ejemplo, en los tiempos t1, t2 y t3, lo realizará la estimación de las posiciones e1, e2 y e3, siempre basados en los cálculos de velocidad y rumbo que  entre las dos últims posiciones conocidas (U y A), y aplicando el factor de ganancia de forma proporcional.
 
-[![ScreenShot](src="https://i.ytimg.com/vi/6ClzYx2I5gQ/hqdefault.jpg")](https://www.youtube.com/watch?v=7mY_J5hPdOo)
+[![ScreenShot](https://i.ytimg.com/vi/6ClzYx2I5gQ/hqdefault.jpg)](https://www.youtube.com/watch?v=7mY_J5hPdOo)
 
 
 ![EPS: figura 1](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/img/Estimacion-posicion-v6.0-B.png)
