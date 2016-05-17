@@ -10,7 +10,7 @@ Además, el sistema EPS mejora la fluidez del seguimiento, en especial para aque
 
 Cuando el tracker recibe la posición actual del aeromodelo (A) tuiliza la información disponible de la última posición almacenada (U) para estimar la velocidad y rumbo que lleva el aeromodelo entre esas dos posiciones, y aplicando un factor de ganancia (configurable por el usuario) al valor de la distancia que se estima puede ser recorrida, calcula la posición estimada (E) a la que probablemente se moverá el aeromodelo.
 
-
+![EPS: figura 1](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/img/Estimacion-posicion-v6.0-A.png)
 
 Cuanto mayor sea la frecuencia a la que se reciben posiciones desde la telemetría, más efectivo será el sistema de predicción, pues en cortos periodos de tiempo (milisegundos) es poco probable que haya grandes variaciones de velocidad  y rumbo.
 
