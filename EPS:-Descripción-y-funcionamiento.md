@@ -12,5 +12,8 @@ Cuando el tracker recibe la posición actual del aeromodelo (A) tuiliza la infor
 
 ![EPS: figura 1](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/img/Estimacion-posicion-v6.0-A.png)
 
-Cuanto mayor sea la frecuencia a la que se reciben posiciones desde la telemetría, más efectivo será el sistema de predicción, pues en cortos periodos de tiempo (milisegundos) es poco probable que haya grandes variaciones de velocidad  y rumbo.
+Cuanto mayor sea la frecuencia a la que se reciben posiciones desde la telemetría, más efectivo será el sistema de EPS, pues en cortos periodos de tiempo (milisegundos) es poco probable que haya grandes variaciones de velocidad  y rumbo.
 
+Además, el sistema EPS realiza un proceso de muestreo y estimación cíclico, y vuelve a realizar estimación si no recibe desde el aeromodelo una nueva posición transcurrido un tiempo determinado (también configurable por el usuario). Si el tiempo entre dos posiciones lo dividimos en intervalos regulares de 250 milisegundos, por ejemplo, en los tiempos t1, t2 y t3, lo realizará la estimación de las posiciones e1, e2 y e3, siempre basados en los cálculos de velocidad y rumbo que  entre las dos últims posiciones conocidas (U y A), y aplicando el factor de ganancia de forma proporcional.
+
+![EPS: figura 1](https://github.com/raul-ortega/amv-open360tracker-32bits/blob/master/img/Estimacion-posicion-v6.0-B.png)
