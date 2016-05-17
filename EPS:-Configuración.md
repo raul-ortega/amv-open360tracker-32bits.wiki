@@ -37,4 +37,5 @@ set eps_frequency=250 (valor por defecto)
 
 4. Navegar hasta la opcion SAVE con pulsaciones cortas del botón configuración, y realizar una pulsación corta con el botón home.
 ``
+
 Más información sobre la utilización del [menú de configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Botones:-MEN%C3%9A).
