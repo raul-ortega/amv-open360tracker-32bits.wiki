@@ -30,7 +30,7 @@
 - [Ayuda](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-ayuda)
 - [Lista completa de parámetros](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-Lista-de-par%C3%A1metros-set)
 
-## Sistema de Posición Estimada (EPS)
+## EPS (Sistema de Posición Estimada)
 - [Descripción y funcionamiento](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/EPS:-Descripci%C3%B3n-y-funcionamiento)
 - [Configuración](https://github.com/raul-ortega/amv-open360tracker-32bits/wiki/Modo-CLI:-configuraci%C3%B3)
 
