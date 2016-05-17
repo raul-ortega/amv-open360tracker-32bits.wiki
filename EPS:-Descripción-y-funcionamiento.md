@@ -2,10 +2,15 @@ El firmware dispone de un Sistema de Posición Estimada que mejora notablemente 
 
 La incorporación de esta nueva resuelve el ángulo de desfase horizontal existente entre el aeromodelo y la antena. Cando el tracker recibe las coordenadas de la posición del aeromodelo, mueve la antena a dicha posición, pero desde que recibe dicha posición hasta que la antena se mueve transcurre un tiempo en el que el aeromodelo se ha estado desplazando, por lo que la antena siempre apunta con sierto retraso con respecto al aeromodelo.
 
-El sistema EPS dota al antenna tracker de un comportamiento predictivo, esto es, el tracker intentará anticiparse a los movimientos del aeromodelo para que la antena apunte lo más fielmente a su posición real, y no a la última posición recibida.
+El sistema EPS dota al antenna tracker de un comportamiento predictivo, esto es, el tracker intentará anticiparse a los movimientos del aeromodelo para que la antena apunte lo más fielmente posible a su posición real, en lugar de a la última posición recibida.
 
 Además, el sistema EPS mejora la fluidez del seguimiento, en especial para aquellos casos en los que la telemetría no se recibe a baja frecuencia.
 
 **Estimación de la Posición**
 
-Cuando el tracker recibe la posición actual del aeromodelo (A) tuiliza la información disponible de la última posición almacenada (U) estima una nueva posición a una distancia calculada como el resultado de aplicar una ganancia equivalente al 50% (eps_gain por defecto) de la distancia que que podría recorrer a dicha velocidad.
+Cuando el tracker recibe la posición actual del aeromodelo (A) tuiliza la información disponible de la última posición almacenada (U) para estimar la velocidad y rumbo que lleva el aeromodelo entre esas dos posiciones, y aplicando un factor de ganancia (configurable por el usuario) al valor de la distancia que se estima puede ser recorrida, calcula la posición estimada (E) a la que probablemente se moverá el aeromodelo.
+
+
+
+Cuanto mayor sea la frecuencia a la que se reciben posiciones desde la telemetría, más efectivo será el sistema de predicción, pues en cortos periodos de tiempo (milisegundos) es poco probable que haya grandes variaciones de velocidad  y rumbo.
+
